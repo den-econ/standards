@@ -9,11 +9,8 @@ at a glance on the organization page.
 
 | Prefix | Type | Example |
 |--------|------|---------|
-| `WP-` | Working Papers | `WP-003-night-light-forecasting` |
-| `REPORT-` | Policy Reports | `REPORT-inflation-2026-q1` |
-| `DATA-` | Standalone Datasets | `DATA-ntl-indonesia-province` |
-| `TOOL-` | Reusable Tools / Packages | `TOOL-panel-ardl-helper` |
-| `DASH-` | Dashboards / Apps | `DASH-grdp-tracker` |
+| `WP-` | Working Papers | `wp-night-light-forecasting` |
+| `brief-` | Policy Reports | `brief-inflation-2026-q1` |
 
 Rules:
 - All lowercase
