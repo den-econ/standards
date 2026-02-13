@@ -16,7 +16,6 @@ Rules:
 - All lowercase
 - Hyphens between words, not underscores
 - No spaces, no special characters
-- Working paper numbers are zero-padded to 3 digits: `WP-003`, not `WP-3`
 
 ---
 
